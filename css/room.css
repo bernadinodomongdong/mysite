@@ -1,0 +1,14 @@
+#intro { position: fixed; inset: 0; z-index: 50; background: #000; color: #e8e8e8; font-family: ui-monospace, Consolas, monospace; }
+#intro canvas { display: block; }
+#boot { position: absolute; inset: 0; padding: 2rem; background: #000; }
+#boot ul { list-style: none; padding: 0; min-height: 8rem; }
+#intro button { font: inherit; background: #000; color: #fff; border: 2px solid #fff; padding: .5rem 1.25rem; }
+#skip { position: absolute; right: 1rem; bottom: 1rem; z-index: 2; }
+#enter { position: absolute; left: 50%; bottom: 4rem; transform: translateX(-50%); }
+#intro [hidden] { display: none; }
+#intro.done { opacity: 0; visibility: hidden; transition: opacity .6s, visibility .6s; }
+#screen-layer { position: absolute; top: 0; left: 0; }
+#screen-layer iframe { width: 1024px; height: 672px; border: 0; pointer-events: none; }
+#intro.using #screen-layer iframe { pointer-events: auto; }
+#boot, #enter, #back, #skip { z-index: 2; }
+#back { position: absolute; left: 1rem; bottom: 1rem; }
