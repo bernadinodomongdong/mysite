@@ -3,7 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bernadino T. Domongdong | Data Quality Specialist</title>
+<title>Bernadino Domongdong | Data Quality Specialist, ETL &amp; SQL Developer</title>
+<meta name="description" content="Data Quality Specialist and ETL/SQL developer in Cebu City, Philippines. Talend, SSIS, SQL Server and data warehousing. Open to remote freelance and contract work.">
+<link rel="canonical" href="https://bernadinodomongdong.github.io/mysite/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Bernadino Domongdong | Data Quality Specialist, ETL &amp; SQL Developer">
+<meta property="og:description" content="Data Quality Specialist and ETL/SQL developer in Cebu City, Philippines. Talend, SSIS, SQL Server and data warehousing. Open to remote freelance and contract work.">
+<meta property="og:url" content="https://bernadinodomongdong.github.io/mysite/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Bernadino T. Domongdong", "alternateName": "Domons", "jobTitle": "Data Quality Specialist", "url": "https://bernadinodomongdong.github.io/mysite/", "email": "mailto:bernadinodomongdong@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Cebu City", "addressCountry": "PH"}, "alumniOf": "Cebu Technological University", "knowsAbout": ["ETL", "SQL", "Talend", "SSIS", "SQL Server", "Data Warehousing", "Data Quality"], "sameAs": ["https://www.linkedin.com/in/bernadinodomongdong/", "https://github.com/bernadinodomongdong"]}</script>
+<script>if('IntersectionObserver' in window)document.documentElement.classList.add('js')</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -477,11 +485,11 @@ footer {
   from { opacity: 0; transform: translateY(18px); }
   to   { opacity: 1; transform: translateY(0); }
 }
-.reveal {
+.js .reveal {
   opacity: 0; transform: translateY(22px);
   transition: opacity 0.55s ease, transform 0.55s ease;
 }
-.reveal.visible { opacity: 1; transform: translateY(0); }
+.js .reveal.visible { opacity: 1; transform: translateY(0); }
 
 /* ── DIVIDER LINE ── */
 .section-divider {
@@ -502,6 +510,23 @@ footer {
   .dl-section .btn { width: 100%; }
   .stat-num { font-size: 1.35rem; }
 }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition: none !important; scroll-behavior: auto !important; } .js .reveal { opacity: 1; transform: none; } }
+
+/* ── Ledger theme ── */
+:root { --bg:#F3F6F4; --bg2:#E7EEEA; --surface:#FFFFFF; --surface2:#E7EEEA; --border:#C9D6CF; --border2:#9DB5AA; --accent:#0B6B53; --accent2:#0B6B53; --green:#0B6B53; --text:#12261F; --muted:#4A6359; --tag-bg:#E3EFE9; --tag-text:#0B5A46; --mono:'Inter',sans-serif; color-scheme:light; }
+nav, .nav-links { background:var(--surface) !important; }
+@media (min-width:641px){ .nav-links { background:transparent !important; } }
+.hero { min-height:auto; padding-top:7rem; }
+.hero-name { font-size:clamp(2rem,4.6vw,3.3rem); max-width:16ch; }
+.hero-visual { display:block; flex:1 1 300px; max-width:420px; opacity:1; animation:none; background:var(--surface); border:2px solid var(--text); padding:1.25rem; }
+.demo-head { font-weight:700; margin-bottom:.5rem; }
+.demo { width:100%; border-collapse:collapse; margin-bottom:1rem; font-size:.9rem; }
+.demo caption { caption-side:bottom; text-align:left; color:var(--muted); font-size:.75rem; padding-top:.4rem; }
+.demo th, .demo td { text-align:left; padding:.55rem .4rem; border-bottom:1px solid var(--border); }
+.demo td { white-space:pre-wrap; background:#FDF0C8; }
+.demo td.ok { background:var(--tag-bg); font-weight:600; }
+.skill-card:hover, .clink:hover { transform:none; box-shadow:none; }
+.footer-right { color:var(--muted); }
 </style>
 </head>
 <body>
@@ -522,57 +547,35 @@ footer {
 </nav>
 
 <!-- ════ HERO ════ -->
+<main>
 <div class="hero">
   <div class="hero-bg-grid"></div>
   <div class="hero-glow"></div>
   <div class="hero-inner">
-    <p class="hero-eyebrow">// Data Quality Specialist · Cebu City, Philippines</p>
-    <h1 class="hero-name">
-      Bernadino T.<br><span class="highlight">Domongdong</span>
-    </h1>
+    <h1 class="hero-name">I turn messy business data into data you can trust.</h1>
     <p class="hero-role">
-      <b>Data Quality Specialist</b> &nbsp;·&nbsp; <b>Backend Developer</b> &nbsp;·&nbsp; <b>IoT Enthusiast</b>
+      <b>Data Quality Specialist</b> &nbsp;·&nbsp; <b>ETL Developer</b> &nbsp;·&nbsp; <b>SQL Developer</b>
     </p>
-    <p class="hero-desc">
-      Building clean data pipelines and reliable backend systems for enterprise-scale environments.
-    </p>
+    <p class="hero-desc">I'm Bernadino “Domons” Domongdong from Cebu City. I write SQL and build Talend and SSIS pipelines that collect, check and organize data for reports. Open to remote freelance and contract work.</p>
     <div class="hero-actions">
-      <button class="btn btn-primary" id="hero-dl-btn">⬇&nbsp; Download Resume</button>
+      <a class="btn btn-primary" href="Bernadino_Domongdong_CV.pdf" download>⬇&nbsp; Download Resume</a>
       <a class="btn btn-outline" href="#contact">Get In Touch</a>
       <a class="btn btn-outline" href="https://www.linkedin.com/in/bernadinodomongdong/" target="_blank">in&nbsp; LinkedIn</a>
     </div>
-    <div class="hero-stats">
-      <div>
-        <div class="stat-num">1+</div>
-        <div class="stat-label">Years Experience</div>
-      </div>
-      <div>
-        <div class="stat-num">3</div>
-        <div class="stat-label">Roles & Internships</div>
-      </div>
-      <div>
-        <div class="stat-num">5</div>
-        <div class="stat-label">Certifications</div>
-      </div>
-    </div>
+    
   </div>
 
   <div class="hero-visual">
-    <div class="code-card">
-      <div class="code-card-bar">
-        <span class="code-dot red"></span>
-        <span class="code-dot yellow"></span>
-        <span class="code-dot green"></span>
-        <span class="code-card-title">profile.js</span>
-        <span class="code-card-status">online</span>
-      </div>
-      <pre class="code-card-body"><code><span class="tok-key">const</span> <span class="tok-var">domons</span> <span class="tok-punc">=</span> <span class="tok-punc">{</span>
-  <span class="tok-prop">role</span><span class="tok-punc">:</span> <span class="tok-str">"Data Quality Specialist"</span><span class="tok-punc">,</span>
-  <span class="tok-prop">stack</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"SQL Server"</span><span class="tok-punc">,</span> <span class="tok-str">"Talend"</span><span class="tok-punc">,</span> <span class="tok-str">"SSIS"</span><span class="tok-punc">]</span><span class="tok-punc">,</span>
-  <span class="tok-prop">focus</span><span class="tok-punc">:</span> <span class="tok-str">"clean data, reliable pipelines"</span><span class="tok-punc">,</span>
-  <span class="tok-prop">status</span><span class="tok-punc">:</span> <span class="tok-str">"open for freelance work"</span>
-<span class="tok-punc">};</span><span class="tok-cursor"></span></code></pre>
-    </div>
+    <p class="demo-head">What I do, in one record</p>
+    <table class="demo"><caption>Made-up example data</caption>
+      <tbody>
+        <tr><th scope="row">Name</th><td data-raw="  juan DELA cruz " data-clean="Juan Dela Cruz"></td></tr>
+        <tr><th scope="row">Phone</th><td data-raw="0917-000 0000" data-clean="+63 917 000 0000"></td></tr>
+        <tr><th scope="row">Date</th><td data-raw="3/7/26" data-clean="2026-03-07"></td></tr>
+        <tr><th scope="row">Price</th><td data-raw="PHP1,250" data-clean="1250.00"></td></tr>
+      </tbody>
+    </table>
+    <button type="button" class="btn btn-primary" id="clean-btn" aria-pressed="false">Clean this data</button>
   </div>
 </div>
 
@@ -581,9 +584,8 @@ footer {
 <!-- ════ ABOUT ════ -->
 <div class="section-wrap" id="about">
   <div class="reveal">
-    <p class="section-eyebrow">01 · About</p>
-    <h2 class="section-title">Who I Am</h2>
-    <p class="section-sub">A data-driven IT professional passionate about turning raw data into actionable insights.</p>
+    <h2 class="section-title">About me</h2>
+    <p class="section-sub">I make sure the numbers behind business reports are complete and correct.</p>
   </div>
   <div class="about-grid reveal">
     <div class="about-text">
@@ -597,9 +599,11 @@ footer {
       <ul class="info-list">
         <li><span class="lbl">Location</span><span class="val">Cebu City, Philippines</span></li>
         <li><span class="lbl">Email</span><span class="val"><a href="mailto:bernadinodomongdong@gmail.com">bernadinodomongdong@gmail.com</a></span></li>
-        <li><span class="lbl">Phone</span><span class="val">09270776322</span></li>
+        <li><span class="lbl">Phone</span><span class="val">+63 927 077 6322</span></li>
         <li><span class="lbl">LinkedIn</span><span class="val"><a href="https://www.linkedin.com/in/bernadinodomongdong/" target="_blank">linkedin.com/in/bernadinodomongdong</a></span></li>
-        <li><span class="lbl">Website</span><span class="val"><a href="https://bernadinodomongdong.netlify.app" target="_blank">bernadinodomongdong.netlify.app</a></span></li>
+        <li><span class="lbl">Website</span><span class="val"><a href="https://bernadinodomongdong.github.io/mysite/" target="_blank">bernadinodomongdong.github.io/mysite</a></span></li>
+        <li><span class="lbl">GitHub</span><span class="val"><a href="https://github.com/bernadinodomongdong" target="_blank" rel="noopener">github.com/bernadinodomongdong</a></span></li>
+        <li><span class="lbl">Time zone</span><span class="val">Philippine Time (UTC+8)</span></li>
         <li><span class="lbl">Status</span><span class="val" style="color:var(--green)">● Available for client projects</span></li>
       </ul>
     </div>
@@ -611,13 +615,11 @@ footer {
 <!-- ════ SKILLS ════ -->
 <div class="section-wrap alt-bg" id="skills">
   <div class="reveal">
-    <p class="section-eyebrow">02 · Skills</p>
-    <h2 class="section-title">Technical Toolkit</h2>
-    <p class="section-sub">Technologies and tools I work with day-to-day.</p>
+    <h2 class="section-title">Skills</h2>
+    <p class="section-sub">Grouped by what I use them for.</p>
   </div>
   <div class="skills-grid reveal">
     <div class="skill-card">
-      <div class="skill-card-icon">💻</div>
       <p class="skill-card-title">Languages</p>
       <div class="tag-wrap">
         <span class="tag">PHP</span>
@@ -630,17 +632,16 @@ footer {
       </div>
     </div>
     <div class="skill-card">
-      <div class="skill-card-icon">🗄️</div>
       <p class="skill-card-title">Databases</p>
       <div class="tag-wrap">
         <span class="tag">MySQL</span>
         <span class="tag">SQL Server</span>
+        <span class="tag">IBM DB2 for i</span>
         <span class="tag">SQL Scripting</span>
         <span class="tag">Data Warehouse</span>
       </div>
     </div>
     <div class="skill-card">
-      <div class="skill-card-icon">⚙️</div>
       <p class="skill-card-title">ETL & Tools</p>
       <div class="tag-wrap">
         <span class="tag">Talend</span>
@@ -651,7 +652,6 @@ footer {
       </div>
     </div>
     <div class="skill-card">
-      <div class="skill-card-icon">🔧</div>
       <p class="skill-card-title">Concepts</p>
       <div class="tag-wrap">
         <span class="tag">ETL Design</span>
@@ -669,9 +669,8 @@ footer {
 <!-- ════ EXPERIENCE ════ -->
 <div class="section-wrap" id="experience">
   <div class="reveal">
-    <p class="section-eyebrow">03 · Experience</p>
-    <h2 class="section-title">Work History</h2>
-    <p class="section-sub">My professional journey so far.</p>
+    <h2 class="section-title">Experience</h2>
+    <p class="section-sub">Newest first.</p>
   </div>
   <div class="timeline reveal">
 
@@ -730,6 +729,18 @@ footer {
       </div>
     </div>
 
+    <div class="tl-item">
+      <div class="tl-date">Personal<br>project</div>
+      <div class="tl-line"></div>
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <p class="tl-role">Blueline: Data Lineage Tracing App</p>
+        <ul class="tl-bullets">
+          <li>Building a web application that traces data lineage and displays it as an interactive graph, using Python (sqlglot) and Cytoscape.js, hosted on Vercel.</li>
+        </ul>
+      </div>
+    </div>
+
     <!-- Capstone -->
     <div class="tl-item">
       <div class="tl-date">2024 – 2025</div>
@@ -753,15 +764,13 @@ footer {
 <!-- ════ EDUCATION & CERTS ════ -->
 <div class="section-wrap alt-bg" id="education">
   <div class="reveal">
-    <p class="section-eyebrow">04 · Education & Certifications</p>
-    <h2 class="section-title">Credentials</h2>
-    <p class="section-sub">Academic background and professional certifications.</p>
+    <h2 class="section-title">Education and certifications</h2>
+    
   </div>
   <div class="edu-certs-grid reveal">
     <!-- Education -->
     <div>
       <div class="edu-card">
-        <div class="edu-card-icon">🎓</div>
         <p class="edu-card-title">Bachelor of Industrial Technology</p>
         <p class="edu-card-sub">Major in Computer Technology<br>Cebu Technological University (CTU)<br>Main Campus, Cebu City</p>
         <div class="badge-wrap">
@@ -773,35 +782,30 @@ footer {
     <!-- Certifications -->
     <div class="certs-list">
       <div class="cert-item">
-        <span class="cert-icon">📜</span>
         <div>
           <p class="cert-name">National Certificate II — CSS</p>
           <p class="cert-org">Computer Systems Servicing · TESDA</p>
         </div>
       </div>
       <div class="cert-item">
-        <span class="cert-icon">🤖</span>
         <div>
           <p class="cert-name">AI Engineering for Developers</p>
           <p class="cert-org">DataCamp</p>
         </div>
       </div>
       <div class="cert-item">
-        <span class="cert-icon">📊</span>
         <div>
           <p class="cert-name">Associate Data Engineering Certificate</p>
           <p class="cert-org">DataCamp</p>
         </div>
       </div>
       <div class="cert-item">
-        <span class="cert-icon">👨‍💻</span>
         <div>
           <p class="cert-name">Member — Google Developer Student Clubs</p>
           <p class="cert-org">GDSC · CTU Chapter</p>
         </div>
       </div>
       <div class="cert-item">
-        <span class="cert-icon">🔀</span>
         <div>
           <p class="cert-name">Version Control Workshop</p>
           <p class="cert-org">Certificate of Completion</p>
@@ -816,19 +820,18 @@ footer {
 <!-- ════ CONTACT ════ -->
 <div class="section-wrap" id="contact">
   <div class="reveal">
-    <p class="section-eyebrow">05 · Contact</p>
-    <h2 class="section-title">Let's Connect</h2>
+    <h2 class="section-title">Work with me</h2>
     <p class="section-sub">Open for freelance projects, contract work, and long-term client partnerships.</p>
   </div>
 
   <!-- Download Banner -->
   <div class="dl-section reveal" style="margin-bottom:2rem;">
-    <button class="btn btn-primary" id="contact-dl-btn">⬇&nbsp; Download CV</button>
+    <a class="btn btn-primary" href="Bernadino_Domongdong_CV.pdf" download>⬇&nbsp; Download CV</a>
   </div>
 
   <div class="contact-grid reveal">
     <div class="contact-text">
-      <p>I'm available for freelance data engineering, backend development, and automation projects — especially for Philippine SMEs looking to clean up their data and streamline manual workflows.</p>
+      <p>I'm available for freelance data engineering, backend development, and automation projects — for local and international clients, including Philippine SMEs looking to clean up their data and streamline manual workflows.</p>
       <p style="margin-top:0.85rem">Feel free to reach out through any of the channels listed here. I typically respond within 24 hours.</p>
     </div>
     <div class="contact-links-wrap">
@@ -840,44 +843,37 @@ footer {
         <span class="clink-icon">in</span>
         <div><span class="clink-label">LinkedIn</span><span class="clink-val">linkedin.com/in/bernadinodomongdong</span></div>
       </a>
-      <a class="clink" href="https://bernadinodomongdong.netlify.app" target="_blank">
+      <a class="clink" href="https://bernadinodomongdong.github.io/mysite/" target="_blank">
         <span class="clink-icon">🌐</span>
-        <div><span class="clink-label">Portfolio</span><span class="clink-val">bernadinodomongdong.netlify.app</span></div>
+        <div><span class="clink-label">Portfolio</span><span class="clink-val">bernadinodomongdong.github.io/mysite</span></div>
       </a>
-      <a class="clink" href="tel:09270776322">
+      <a class="clink" href="tel:+639270776322">
         <span class="clink-icon">📞</span>
-        <div><span class="clink-label">Phone</span><span class="clink-val">09270776322</span></div>
+        <div><span class="clink-label">Phone</span><span class="clink-val">+63 927 077 6322</span></div>
       </a>
     </div>
   </div>
 </div>
 
+</main>
+
 <!-- ════ FOOTER ════ -->
 <footer>
-  <span class="footer-left">© 2025 Bernadino T. Domongdong · Cebu City, Philippines</span>
-  <span class="footer-right">Data Quality Specialist · Backend Dev · IoT</span>
+  <span class="footer-left">© 2026 Bernadino T. Domongdong · Cebu City, Philippines</span>
+  <span class="footer-right">Data Quality · ETL · SQL</span>
 </footer>
 
 <script>
-// ── Embed PDF base64 ──
-const PDF_B64 = "JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOSAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDggMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL0NvbnRlbnRzIDEwIDAgUiAvTWVkaWFCb3ggWyAwIDAgNjEyIDc5MiBdIC9QYXJlbnQgOCAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNiAwIG9iago8PAovUGFnZU1vZGUgL1VzZU5vbmUgL1BhZ2VzIDggMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iago3IDAgb2JqCjw8Ci9BdXRob3IgKFwoYW5vbnltb3VzXCkpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjA2MDkwOTEyMTUrMDAnMDAnKSAvQ3JlYXRvciAoXCh1bnNwZWNpZmllZFwpKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjA2MDkwOTEyMTUrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAoXCh1bnNwZWNpZmllZFwpKSAvVGl0bGUgKFwoYW5vbnltb3VzXCkpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKOCAwIG9iago8PAovQ291bnQgMiAvS2lkcyBbIDQgMCBSIDUgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago5IDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDI4MDAKPj4Kc3RyZWFtCkdiISNdPnVUY0UmcS9xRUZPYUUvMGchM100KkVnXUJkJSNTYlFJdG1lRWc2K1U9Xls7YE83bWwlQDo7cmowcjY1Jm5fOVZpPTZyNidaO3U6ZTojaHA6OktTQE1hKmcvKWwzTyknRFY0USI0KWJFJT0hRjteZ21gTGFraShBWThaKTdVJFp1biVNJE9rTm5gcHM/NDI1XTwzbmBYYiQzL09vOyJAUCVwa1Q3cDchby1yX2BeZG0tbzc9Mk0tYmZhLnEsMmZ1WXVKSVhvT1kwX2tzVUhcIkVJQ1YuRSdEOXFtZC9KIkBgWmdFTWszMVs7Jm5VbGgvUnMmWkBhdSpNWVs/IkosaTFhYj0tbHVjZG8xN2Y5MCZYS2BgMWdKLWBHaiZpR1RxNDNuRDZFKlRVdXRqO0BCQFstT2dJZEJRXzFHSlpjUCFjKUlpNkRkWjM0PUkwKl1hUitLayJEcCphSmVNPCgyZENDP0tpOSMnPmcwZUpHNVxsKERSWihLTyZmJmViI2cyTSk5WXVrWlBcMmwyK3M/LlM0S01RM29Qa25NcU87TW0kPUNNWyw8PG9JPHJnVVsnUmZOLTFsLiQpSzdrVk05J2IjRVA1Zj1gRl8qOjNlPmJdQ15vPkVeXFlQKVsqZSJvKVZvK15JUSwnZ05vKDg3RS1cYVVSM3RvPVxpdFFpMFJkUVA8Y146XU5XSFFzbVZYVmpjN19cW3FyQDNTRkVUV3NuXlptZ2lUNVF0ImEyRCQtLlUxYCZwQEg6KTshKSRPM2g0WlVjLlYtWi5lYF1ZZ3BQbXA7PFFocVdQOTtEP1huTHAkI0ZhUW1AOmpqQFw5SlhiRnUkIXImRlZLRCxzITMpXnI8SkgoVzksXjopRSYvZ0VbTChOK0g4cE9HbyY7X1JrLDNLZGoqNUJtMVE4TkA0Il1HNFdNUTl0Z05GLmtlcEl0K2ZgJixFSlRzXGk7InBuM2FJXDdwT0UpPTNfISFmK08jcGhCMmBJVyo7OmRldGM1dDRPZT07RWdxMmVVbyItQjVSSWooYEdpIjRxUCtOZlVHbSYsVF9lKkJUV0RjIiEsQWpBPkhiSmFvajUnKVtuLTphaFhvS0dBJVRQZnVPK2QmJW5dOm4uYCpbJU5NUiRXVFliV0hfKztaSys6WklAclFYKyxsXFhqMXEqQFh0YlFvS2hVbWAjKWFTUlFKPixVSF11TnQlNi0uPT1YKUwnLkIuOUg4NGJZMkw4Jy5EIl0pTi4tXTVraC8ncis9YXRlRz9IWSFPTzxsVmVgP1VgJSI+bC91PmZQdXFDZSlpOEFCb3A6W0hBI10tJy0+Q1NSRTQlYD5qcUR0Uls6TyltSSdZJkwvJUYoL1YyWFw9Li1pRWQtLUlxL1AzZltwZyFOQjFjYD0zMCMnXlBocmpzXTYzIiU8aG5Hb2RPcGxzTSZJLjMnYGItXVFwSDY4dDEsOm1zMSVKQiRIUDFwQmkmYmUqXGJxSj4mOFZdKj1XVCQ2JFRdRjdGOkEmJWpVP01RUDcvXDpLaXVQVSMzbXJHZj5fXEFKWnVcWmxtSExgOCY3NWZLIjEqb1pILmxjQVBQJ09PaiNTczI2LDFVLTcxNmctITFsKj5OPGE1U25CI11pakJUQmVVbU0xRiI+bkddbGtALy5vQzdRXyduTGI+JjJlazduVmlyQDA2RWlQIzZsWENIMVFKV21pXkIsYS0rc0RERm9WJy45bkEjYk9GUWFlXmJvO2UpVyIwbyFASyZNOk8/L1gmTl4kLjQlRDwrLz05Q0prRSlldUtwODwvTXMoJkJgWGFZREo1Q1ghKExQYlVDbUFfRy1AVzM9UDVBSmVCNE5JLWMxWnBnU1hMIT9vbzlrInM5SU5FbktpMGxxYEcxbEg6LSttP1FHJSM3a0AuZkkiSUdPUFtRZ0B1WDYqK1FtQmtzQGNWJj0ldCZETS9KNC1baCVIaHNqR2I7QidbJGBPZz1lLHVUT0pSZ09lNCU+LCo4LCx0PmVsNHRrVidwLlVVW0hCM3FJVltyOVVVRWohPiU4PCI4aFF0QV0+YS8wQGFsVjBMUj90ZGlsKFtyJzY3Xi1KOnJUVlE2VFFbLSxIVl8ra0VUV0VMRW1kSVVVQm9ycV9tNHIxay1ba0luPzIqKlJsIzVgcVlPUHViQ2kyZVhlTWlcUjRYWyxQa2hSSyQ7czsnM0dGLz1QRF9zMCNOXWdbOytdNWk1MDc8TFk+cUQ6b2ZdXyNMMClwbSlYZDhaSCNEWVcrPF89czdIVC0lcTgnQF9nWmVadD4+UERvSi9tLHFVJk1KLSg/Y0tVIV1UOW9aUj5VJFgqaituWmIwP3FXYi1FZj9ESi8kWFIoTkMlI28+JURpRWhibFU6PV49JSQuPz4sajE6alNFS3BWaUBNMWRjOTpRTzYzXUplIj0lXkE5YTdXSFlWLTJBNUNyVXQjJ2kkI0Q6VlFEJzgxO200NFE8STBzblxKSSJmTlYyLEwxNFEpVkE5XXE0ZSgtL1c+I0FCKTNvbCpmdUtYQ1kzQydOamdfMmJTaSY1XFoqaCU2WFwiTm8+VkNuY01XRUQ6YWZQYmMsPDxPOUVZVTtlOEFpaipuUy8jPkpwZDlPQnBNTklOK0oiIVotQl1ncD1sYmBfRUVgPS1TWk1eVDQqRiQxL2pmOV5uTkExYC9RJlxkaW1hby9kbzdLLy9CUEtMYzYnV1d1QU0hYmpRMWBJZD9nKlsiRC9MKjojK0BGRjtFNFJgYkx1QW4zbWAuO0klQiVfKT86bFNSVDxjJ2FJT1E6XEU4U0JCVCtJdFcqKz8rJUsvYFFWVzxCTiFmPE0kVSw6WVQ6Nm1nTmtlY0szLWFARiMjPTo9KVdjP2BCY2dQNV9ocGhpbkt0XGAuSDVoOF1OSClWSURVX1opVCdmJE0wPipcdVxJIlFLUTVdV1daPTYtNi4rV0FNSHQlRyZ0JWQzJlVPMkhXIWUnamV0Kz9Jai86OG5ZZ3NdTC0mSVRgKGxtPzMzSFdVZ1BWQkw4PyJkYi5qb1RxYSU5SzJPUVxyVEVlVGJwW190PXBrLCRwc1drP1hDWy1DIWNvLmlvJjRAPTY4Sy1RTCgjREc7KDhbPEthWjVNNG5WXyI5OGEnbidIOipoZiEqJ1ozMGVIQ1UhQEBlRztNQUY2Skg3ajhcRWYoPEVAMz1mYHI3S1ojNDNrVTI+USRhNl5dSkZpaVNoMjk9WEVPXGcpMmlOXWhFKzYzKXJ0RU4vLnVwJjdmamA0N21uTUVFJSZiXyU4JFs1MTlrMEZHN2MwO0QlUkEmKS9QcF1pclZYLychTDFJZGJKNVRMVDdjaFpoIVdHVXAnY248MnU0ODVQbzhxP3E1M3I0aSIuWU87LHIiMUNWXmRKblVCQSdfITxNI1IjOnJpbyJna18zZVc7RENpaDNfI3VGcTY7c0paSWJLKiUyOE5gcXFJYVc0IU5JYVlDN1NLVzJITkUkI2JFYjhiVmlPKjlQcnRCMWkkLjZSb2FUJFtDSzdMcS02TFhmNHNcU2QkIlM7Jm9AVFFyI1U4KD9qOlUoMUkhPzpjKiUrYmRPYiFkbTQ+YWosN21aOi4vT2lIbXR1KlRcNFVvOC91JUNXODdUclQzZVBQW3QiJE5JO0VdLWBuR0VKX1xCRlc0X3U3dGwiLipyK3RuYEphJmZzbGFeQjUhb2lUIS1sWWhKYm1zZzFhTShKfj5lbmRzdHJlYW0KZW5kb2JqCjEwIDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDc4Nwo+PgpzdHJlYW0KR2F1SEk5NWlOTCZBSWBkayM9P0BaTHRyRXA1cDJUXGRFLWJEcVlSOExGaEI3cC85V1Y3SSNzJmZcZiItVyQ1NS4oK2BZOGJeUFZESlYmZGpEOC5HWV5xIzFxKERKOCI0VSE8ayEuPiM8aD4/JCdSbit0bjBxXDRYTms5MkA+TCVQI1U+JSQjMmVnTzdib2VWTCkibGhbXHVyOklrPHNwSVlwYjZ0cTImKnM7cTNtKC0/R0MoJydwPSxpYUghP0FYWy8mYyIoLzViZyllZmJhPSIvaykzZWZiKzA9clRSVlJtZkRyUCJCKydfLTdNTDI9LXRxUEw0cUptJS5nJHBCYD07WUpVJColY245NUlCV1gnREdAWWZJNS1YPmVRUHE0Ik5HUHAuO0o3Z1x0WT5CS3MuLWJxSScxU2hdVUwkV09eaCNiajxNISRCRmtgWCpoL0ddJV5ZRl4vOi9KOi8sJGdWQjhvKXIjJDIqLUwiVEgxYjhJR2U7PDNKPzoyQ1pScEtBJUpAMDlAM3NRTkIkMGVzYHMoMklIZXJNYixtMDlNLUdBb1IvJ0oic1AmRGxLQkUhcWA9UyIqUSYrISU3ZlUhZ1w+al4vY1BNP046O2chJmckU25RUUIjZlRnQkVAL20wPDlvYmopOURELT8qUyFlbTcocDRhcEhSXk1LWDE2JVFLa3IzLzswUWtfYSxPdUgqT0gqQjBpXFFhJyRqSDhmMURPZSFkdD5LPWY1MypVYyZjUVlPNj8sPDdOPiErPyY9MlNZWDVAO2U6JEtaT1lVKUdnUG5JbEw9MFViRy5TI2VyTzNAYmdPQHEmZVcicWdOP24pZlg7MSNEZ01kIU91ZDtwaDdHWSZBKF04Ni5RXjNAOkUiJSZxIThqa3MoKG1aJGxQSzJoTlhwV0MkZEgtPjtJRClFQVNDZktcPnExX0QtIWlMcjhjKT88MCQvK0lqZWVdVHFxMDdaWk5WcExccVlTNjM0dTk6TmEuPlExWWJHLVJbVTo4P2UqOCgxdDlCcSJNays2YFksLFF0RVt+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDExCjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA3MDggMDAwMDAgbiAKMDAwMDAwMDc3NiAwMDAwMCBuIAowMDAwMDAxMDU2IDAwMDAwIG4gCjAwMDAwMDExMjEgMDAwMDAgbiAKMDAwMDAwNDAxMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzxhMmQ1MzM3NjVjNmZhZjFhODNjYjFjOTU2OTUzMWRkYj48YTJkNTMzNzY1YzZmYWYxYTgzY2IxYzk1Njk1MzFkZGI+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDcgMCBSCi9Sb290IDYgMCBSCi9TaXplIDExCj4+CnN0YXJ0eHJlZgo0ODkwCiUlRU9GCg==";
-
-function downloadResume() {
-  try {
-    const byteChars = atob(PDF_B64);
-    const byteNums = new Uint8Array(byteChars.length);
-    for (let i = 0; i < byteChars.length; i++) byteNums[i] = byteChars.charCodeAt(i);
-    const blob = new Blob([byteNums], { type: 'application/pdf' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url; a.download = 'BERNADINO_DOMONGDONG_CV.pdf';
-    document.body.appendChild(a); a.click();
-    document.body.removeChild(a); URL.revokeObjectURL(url);
-  } catch(e) { alert('Download failed. Please try again.'); }
+// ── Data cleaning demo ──
+const cleanBtn = document.getElementById('clean-btn');
+const cells = document.querySelectorAll('.demo td');
+function showData(clean) {
+  cells.forEach(td => { td.textContent = clean ? td.dataset.clean : td.dataset.raw; td.classList.toggle('ok', clean); });
+  cleanBtn.textContent = clean ? 'Show the messy version' : 'Clean this data';
+  cleanBtn.setAttribute('aria-pressed', clean);
 }
-
-document.getElementById('hero-dl-btn').addEventListener('click', downloadResume);
-document.getElementById('contact-dl-btn').addEventListener('click', downloadResume);
+cleanBtn.addEventListener('click', () => showData(cleanBtn.getAttribute('aria-pressed') !== 'true'));
+showData(false);
 
 // ── Mobile nav toggle ──
 const siteNav = document.getElementById('site-nav');
