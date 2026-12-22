@@ -1,30 +1,45 @@
-body { margin: 0; height: 100vh; height: 100dvh; padding: 2vmin; background: #2b2b33; font-family: system-ui, sans-serif; }
-.monitor { height: 100%; display: flex; flex-direction: column; border: solid #d8d2c0; border-width: 2vmin 2vmin 4vmin; border-radius: 16px; overflow: hidden; }
-.screen { flex: 1; position: relative; overflow: auto; background: #0f766e; padding: 1rem; }
-.title { color: #fff; text-align: right; font-size: 1.4rem; }
-.title small { display: block; font-size: .9rem; }
+body { margin: 0; height: 100vh; height: 100dvh; font-family: Tahoma, "Segoe UI", sans-serif; background: #000; }
+.monitor { height: 100%; display: flex; flex-direction: column; overflow: hidden; }
+.screen { flex: 1; position: relative; overflow: auto; background: #5fa8a8; padding: .5rem; }
 .icons { display: none; }
-.window { background: #fff; color: #17211f; border: 2px solid #111; box-shadow: 5px 5px 0 #0006; margin-bottom: 1rem; }
-.titlebar { display: flex; justify-content: space-between; align-items: center; padding: .25rem .5rem; background: #1f2a63; color: #fff; font-weight: 700; }
-.close { display: none; }
-.body { padding: 1rem; }
-.body h2 { font-size: 1.3rem; }
-.body h3 { font-size: 1rem; font-weight: 700; margin-top: 1rem; }
+.window { display: flex; flex-direction: column; background: #c3c3c3; color: #222; padding: 3px; margin-bottom: .5rem; border: 2px solid; border-color: #fff #222 #222 #fff; }
+.titlebar { display: flex; justify-content: space-between; align-items: center; padding: 2px 4px; background: #2a2fa8; color: #fff; font-weight: 700; font-size: .85rem; touch-action: none; user-select: none; }
+.titlebar button, .taskbar button, .taskbar a { background: #c3c3c3; color: #000; border: 2px solid; border-color: #fff #222 #222 #fff; text-decoration: none; font-size: .8rem; }
+.titlebar button { width: 1.5rem; margin-left: 2px; line-height: 1; }
+.body { background: #fff; padding: 1rem; overflow: auto; flex: 1; min-height: 0; }
+.body h2 { font: 900 2rem Georgia, serif; }
+.body h3 { font: 700 1.2rem Georgia, serif; margin-top: 1.25rem; }
+.body .hero { font-size: 3rem; margin-top: 1rem; }
+.role { font: 1.3rem Georgia, serif; }
+.side button { display: block; background: none; border: 0; padding: .35rem 0; color: #2323c8; text-decoration: underline; text-transform: uppercase; }
+.side button.active { font-weight: 700; color: #6b21a8; }
+.side strong { display: block; font: 900 1.4rem/1.1 Georgia, serif; }
+.side small { display: block; margin-bottom: 1rem; }
 .demo td { white-space: pre-wrap; background: #fdf0c8; }
 .demo td.ok { background: #d9efe5; }
-.taskbar { display: flex; justify-content: space-between; align-items: center; padding: .4rem .75rem; background: #c6c6c6; }
+.taskbar { display: flex; gap: .5rem; align-items: center; padding: 3px 6px; background: #c3c3c3; border-top: 2px solid #fff; }
+.taskbar button, .taskbar a { padding: 2px 10px; }
+.taskbar time { margin-left: auto; font-size: .8rem; }
+.page + .page { margin-top: 2rem; }
 
-/* Desktop mode (only when JavaScript runs) */
-.js .icons { display: grid; gap: 1rem; width: 6.5rem; position: absolute; top: 1rem; left: 1rem; }
-.icon { background: none; border: 0; color: #fff; font-size: .85rem; }
-.icon span { display: block; width: 44px; height: 34px; margin: 0 auto .25rem; background: #f4d35e; border: 2px solid #111; border-top-width: 8px; }
-.js .window { display: none; position: absolute; top: 4.5rem; left: 8.5rem; width: min(640px, calc(100% - 9.5rem)); max-height: calc(100% - 5.5rem); flex-direction: column; }
+.js .window { display: none; position: absolute; }
 .js .window.open { display: flex; }
-.js .body { overflow: auto; }
-.js .close { display: block; background: #c6c6c6; border: 1px solid #111; line-height: 1; padding: 0 .4rem; }
+.js .window.showcase { left: 7rem; top: 1rem; width: calc(100% - 8rem); height: calc(100% - 2rem); }
+.js .window.small { left: 30%; top: 15%; width: 360px; max-width: 90%; }
+.js .window.max { left: 0 !important; top: 0 !important; width: 100% !important; height: 100% !important; }
+.js .showcase .body { display: flex; gap: 1.5rem; overflow: hidden; }
+.js .side { flex: 0 0 9rem; }
+.js .content { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding-right: .5rem; }
+.js .page { display: none; margin: 0; }
+.js .page.active { display: block; }
+.js .icons { display: grid; gap: 1rem; position: absolute; top: .75rem; left: .5rem; width: 6rem; }
+.icon { background: none; border: 0; color: #fff; font-size: .8rem; }
+.icon span { display: block; width: 40px; height: 32px; margin: 0 auto .25rem; background: #e8e8e8; border: 2px solid #222; border-top: 8px solid #2a2fa8; }
 
 @media (max-width: 640px) {
-  .js .title { display: none; }
-  .js .icons { position: static; width: auto; grid-template-columns: repeat(3, 1fr); }
-  .js .window { top: .5rem; left: .5rem; width: calc(100% - 1rem); max-height: calc(100% - 1rem); }
+  .js .window.showcase, .js .window.small { left: 0; top: 0; width: 100%; height: 100%; }
+  .js .showcase .body { flex-direction: column; gap: .5rem; }
+  .js .side { flex: none; }
+  .side strong, .side small { display: none; }
+  .side button { display: inline-block; margin-right: .75rem; }
 }

@@ -1,22 +1,48 @@
 (() => {
   document.documentElement.classList.add('js');
-  const windows = document.querySelectorAll('.window');
-  let top = 1;
+  const screen = document.querySelector('.screen');
+  let z = 1;
+  const front = (win) => { win.style.zIndex = ++z; };
 
-  function open(id) {
-    const win = document.getElementById(id);
+  document.querySelectorAll('[data-open]').forEach((el) => el.addEventListener('click', () => {
+    const win = document.getElementById(el.dataset.open);
     win.classList.add('open');
-    win.style.zIndex = ++top;
-    win.querySelector('.close').focus({ preventScroll: true });
-  }
+    front(win);
+  }));
 
-  document.querySelectorAll('[data-open]').forEach((icon) => {
-    icon.addEventListener('click', () => open(icon.dataset.open));
-  });
-  windows.forEach((win) => {
+  document.querySelectorAll('.window').forEach((win) => {
+    const bar = win.querySelector('.titlebar');
+    win.addEventListener('pointerdown', () => front(win));
     win.querySelector('.close').addEventListener('click', () => win.classList.remove('open'));
+    win.querySelector('.min').addEventListener('click', () => win.classList.remove('open'));
+    win.querySelector('.max').addEventListener('click', () => win.classList.toggle('max'));
+
+    // Drag by the title bar
+    let grab = null;
+    bar.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('button') || win.classList.contains('max') || innerWidth <= 640) return;
+      grab = { x: e.clientX - win.offsetLeft, y: e.clientY - win.offsetTop };
+      bar.setPointerCapture(e.pointerId);
+    });
+    bar.addEventListener('pointermove', (e) => {
+      if (!grab) return;
+      const clamp = (v, max) => Math.min(Math.max(v, 0), max);
+      win.style.left = clamp(e.clientX - grab.x, screen.clientWidth - 80) + 'px';
+      win.style.top = clamp(e.clientY - grab.y, screen.clientHeight - 30) + 'px';
+    });
+    ['pointerup', 'pointercancel'].forEach((type) => bar.addEventListener(type, () => { grab = null; }));
   });
-  open('about');
+
+  // Showcase side menu
+  const content = document.querySelector('.content');
+  function show(id) {
+    document.querySelectorAll('.page').forEach((p) => p.classList.toggle('active', p.id === 'page-' + id));
+    document.querySelectorAll('[data-page]').forEach((b) => b.classList.toggle('active', b.dataset.page === id));
+    content.scrollTop = 0;
+  }
+  document.querySelectorAll('[data-page]').forEach((b) => b.addEventListener('click', () => show(b.dataset.page)));
+  show('home');
+  document.getElementById('showcase').classList.add('open');
 
   // Data cleaning demo
   const button = document.getElementById('clean-btn');
@@ -31,11 +57,7 @@
   button.addEventListener('click', () => showData(button.getAttribute('aria-pressed') !== 'true'));
   showData(false);
 
-  // Clock in the visitor's local time
-  const clock = document.getElementById('clock');
-  const tick = () => {
-    clock.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-  };
+  const tick = () => { document.getElementById('clock').textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); };
   tick();
   setInterval(tick, 1000);
 })();
